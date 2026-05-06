@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Platform</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    background: #1e3a8a;
+    color: white;
+    padding: 15px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.subject {
+    background: white;
+    margin: 15px 0;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.subject input {
+    display: none;
+}
+
+.grade-label {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 5px;
+    background: #2563eb;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+#showa:checked ~ .a {
+    display: block;
+}
+
+#hidea:checked ~ .a {
+    display: none;
+}
+.hide-label {
+    background: #dc2626 !important;
+}
+
+.questions {
+    display: none;
+    margin-top: 15px;
+}
+
+.box {
+    background: #f0f0f0;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+}
+
+/* SHOW RULES */
+#g9m:checked ~ .g9,
+#g10m:checked ~ .g10,
+#g11m:checked ~ .g11,
+#g12m:checked ~ .g12,
+#g9p:checked ~ .p9,
+#g10p:checked ~ .p10,
+#g11p:checked ~ .p11,
+#g12p:checked ~ .p12,
+#g9c:checked ~ .c9,
+#g10c:checked ~ .c10,
+#g11c:checked ~ .c11,
+#g12c:checked ~ .c12,
+#g9b:checked ~ .b9,
+#g10b:checked ~ .b10,
+#g11b:checked ~ .b11,
+#g12b:checked ~ .b12,
+#g9e:checked ~ .e9,
+#g10e:checked ~ .e10,
+#g11e:checked ~ .e11,
+#g12e:checked ~ .e12 {
+    display: block;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>📚 Study Platform</h1>
+<p>Grades 9–12 with Questions</p>
+</header>
+
+<div class="container">
+
+<!-- ================= MATH ================= -->
+<div class="subject">
+<h2>➗ Mathematics</h2>
+
+<label class="grade-label" for="g9m">G9</label>
+<label class="grade-label" for="g10m">G10</label>
+<label class="grade-label" for="g11m">G11</label>
+<label class="grade-label" for="g12m">G12</label>
+<label class="grade-label hide-label" for="hidem">Hide</label>
+
+<input type="radio" name="math" id="g9m">
+<input type="radio" name="math" id="g10m">
+<input type="radio" name="math" id="g11m">
+<input type="radio" name="math" id="g12m">
+<input type="radio" name="math" id="hidem" checked>
+
+<div class="questions g9"><div class="box">G9: Solve 2x + 3 = 7</div></div>
+<div class="questions g10"><div class="box">G10: Linear equation x + y = 10</div></div>
+<div class="questions g11"><div class="box">G11: Factor x² + 5x + 6</div></div>
+<div class="questions g12"><div class="box">G12: Differentiate x²</div></div>
+</div>
+
+<!-- ================= PHYSICS ================= -->
+<div class="subject">
+<h2>⚡ Physics</h2>
+
+<label class="grade-label" for="g9p">G9</label>
+<label class="grade-label" for="g10p">G10</label>
+<label class="grade-label" for="g11p">G11</label>
+<label class="grade-label" for="g12p">G12</label>
+<label class="grade-label hide-label" for="hidep">Hide</label>
+
+<input type="radio" name="phy" id="g9p">
+<input type="radio" name="phy" id="g10p">
+<input type="radio" name="phy" id="g11p">
+<input type="radio" name="phy" id="g12p">
+<input type="radio" name="phy" id="hidep" checked>
+
+<div class="questions p9"><div class="box">G9: What is motion?</div></div>
+<div class="questions p10"><div class="box">G10: Define force</div></div>
+<div class="questions p11"><div class="box">G11: Newton’s 2nd law</div></div>
+<div class="questions p12"><div class="box">G12: Ohm’s law</div></div>
+</div>
+
+<!-- ================= CHEMISTRY ================= -->
+<div class="subject">
+<h2>🧪 Chemistry</h2>
+
+<label class="grade-label" for="g9c">G9</label>
+<label class="grade-label" for="g10c">G10</label>
+<label class="grade-label" for="g11c">G11</label>
+<label class="grade-label" for="g12c">G12</label>
+<label class="grade-label hide-label" for="hidec">Hide</label>
+
+<input type="radio" name="chem" id="g9c">
+<input type="radio" name="chem" id="g10c">
+<input type="radio" name="chem" id="g11c">
+<input type="radio" name="chem" id="g12c">
+<input type="radio" name="chem" id="hidec" checked>
+
+<div class="questions c9"><div class="box">G9: What is atom?</div></div>
+<div class="questions c10"><div class="box">G10: What is molecule?</div></div>
+<div class="questions c11"><div class="box">G11: Balance H2 + O2</div></div>
+<div class="questions c12"><div class="box">G12: Acids and bases</div></div>
+</div>
+
+<!-- ================= BIOLOGY ================= -->
+<div class="subject">
+<h2>🧬 Biology</h2>
+
+<label class="grade-label" for="g9b">G9</label>
+<label class="grade-label" for="g10b">G10</label>
+<label class="grade-label" for="g11b">G11</label>
+<label class="grade-label" for="g12b">G12</label>
+<label class="grade-label hide-label" for="hideb">Hide</label>
+
+<input type="radio" name="bio" id="g9b">
+<input type="radio" name="bio" id="g10b">
+<input type="radio" name="bio" id="g11b">
+<input type="radio" name="bio" id="g12b">
+<input type="radio" name="bio" id="hideb" checked>
+
+<div class="questions b9"><div class="box">G9: What is cell?</div></div>
+<div class="questions b10"><div class="box">G10: Tissue types</div></div>
+<div class="questions b11"><div class="box">G11: Digestive system</div></div>
+<div class="questions b12"><div class="box">G12: DNA structure</div></div>
+</div>
+
+<!-- ================= ENGLISH ================= -->
+<div class="subject">
+<h2>📖 English</h2>
+
+<label class="grade-label" for="g9e">G9</label>
+<label class="grade-label" for="g10e">G10</label>
+<label class="grade-label" for="g11e">G11</label>
+<label class="grade-label" for="g12e">G12</label>
+<label class="grade-label hide-label" for="hidee">Hide</label>
+
+<input type="radio" name="eng" id="g9e">
+<input type="radio" name="eng" id="g10e">
+<input type="radio" name="eng" id="g11e">
+<input type="radio" name="eng" id="g12e">
+<input type="radio" name="eng" id="hidee" checked>
+
+<div class="questions e9"><div class="box">G9: Past tense of go</div></div>
+<div class="questions e10"><div class="box">G10: Sentence structure</div></div>
+<div class="questions e11"><div class="box">G11: Essay writing</div></div>
+<div class="questions e12"><div class="box">G12: Comprehension</div></div>
+</div>
+<!-- ================= APTITUDE ================= -->
+<div class="subject">
+<!-- ================= APTITUDE ================= -->
+<div class="subject">
+<!-- ================= APTITUDE ================= -->
+<div class="subject">
+<h2>🧠 Aptitude</h2>
+
+<!-- Buttons -->
+<label class="grade-label" for="showa">Show Questions</label>
+<label class="grade-label hide-label" for="hidea">Hide</label>
+
+<!-- radios -->
+<input type="radio" name="apt" id="showa">
+<input type="radio" name="apt" id="hidea" checked>
+
+<!-- Questions (INLINE STYLE CONTROL) -->
+<div class="questions a"
+     style="display:none;
+            margin-top:15px;
+            background:#f0f0f0;
+            padding:10px;
+            border-radius:6px;">
+
+<div>Q1: What is 20% of 150?</div>
+<div>Q2: If 4x = 20, find x</div>
+<div>Q3: Series: 2, 4, 8, 16, ?</div>
+
+</div>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>

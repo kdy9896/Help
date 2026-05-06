@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haile-Manas Academy</title>
+
+    <style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+
+h1 {
+    text-align: center;
+    color: #1a1a1a;
+    opacity: 0;
+    animation: fadeDown 1.5s forwards;
+}
+
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+    opacity: 0;
+    transform: translateY(30px);
+    animation: slideUp 1.7s forwards;
+}
+
+
+.card:nth-child(2) { animation-delay: 0.3s; }
+.card:nth-child(3) { animation-delay: 0.6s; }
+.card:nth-child(4) { animation-delay: 0.9s; }
+.card:nth-child(5) { animation-delay: 1.2s; }
+.card:nth-child(6) { animation-delay: 1.5s; }
+.card:nth-child(7) { animation-delay: 1.8s; }
+.card:nth-child(8) { animation-delay: 2.1s; }
+
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 5;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Haile-Manas Academy (HMA)</h1>
+
+    <div class="card">
+        <h2>📍 Location</h2>
+        <p>Debre Birhan, Amhara Region, Ethiopia</p>
+    </div>
+
+    <div class="card">
+        <h2>🏫 School Type</h2>
+        <p>Private co-educational boarding school</p>
+    </div>
+
+    <div class="card">
+        <h2>🎓 Academic System</h2>
+        <p>Haile-Manas Academy follows the Ethiopian national curriculum with strong focus on science and mathematics. The school uses English as the main language of instruction. Students receive extra academic support through supervised study sessions and tutorials. The school also prepares students for national exams and encourages critical thinking and problem-solving skills..</p>
+    </div>
+
+    <div class="card">
+        <h2>🧑‍🎓 Eligibility</h2>
+        <ul>
+            <li>High academic performance students</li>
+            <li>Competitive entrance selection</li>
+            <li>Nationwide admission process</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🏢 Facilities</h2>
+        <ul>
+            <li>Modern classrooms</li>
+            <li>Science laboratories</li>
+            <li>Boarding dormitories</li>
+            <li>Library & ICT center</li>
+            <li>Sports facilities</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🌡️ Environment</h2>
+        <p>Cool highland climate with temperatures ranging from approximately 5°C to 22°C. Quiet and suitable for focused study.</p>
+    </div>
+
+    <div class="card">
+        <h2>🏆 Reputation</h2>
+        <p>One of Ethiopia’s top modern boarding academies known for academic excellence, discipline, and preparing students for top universities.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
